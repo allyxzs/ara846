@@ -1,0 +1,19 @@
+1
+00:00:00,500 --> 00:00:03,800
+NARRADORA: O farol apagou às seis, como sempre.
+
+2
+00:00:04,200 --> 00:00:06,900
+LIA: Você trouxe a chave da casa de máquinas?
+
+3
+00:00:07,300 --> 00:00:08,600
+TOMÁS: Trouxe. E trouxe café.
+
+4
+00:00:09,000 --> 00:00:11,000
+LIA: Então abre logo: a maré está subindo e o barco não espera!
+
+5
+00:00:11,400 --> 00:00:14,900
+TOMÁS: Pronto. Luz acesa, fala no tempo certo.
